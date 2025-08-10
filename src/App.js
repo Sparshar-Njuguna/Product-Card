@@ -1,25 +1,33 @@
-import logo from './logo.svg';
+
+ import React from 'react';
 import './App.css';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import Name from './Name';
+import Price from './Price';
+import Description from './Description';
+import Image from './Image';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container mt-5">
+      <h1 className="text-center mb-4">Product Details</h1>
+      <div className="card shadow rounded p-4">
+        <Image />
+        <Name />
+        <Price />
+        <Description />
+      </div>
+      {/* Optional: Add a CTA or footer here */}
     </div>
   );
 }
 
 export default App;
+
+
+
+
+
+
+
+    
